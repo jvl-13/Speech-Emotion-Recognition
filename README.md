@@ -14,7 +14,7 @@ By applying **attention pooling** and **prototypical loss**, the model learns em
 
 ## 🧩 Proposed Pipeline
 
-![Pipeline Diagram]([pipeline.drawio.png](https://github.com/jvl-13/Speech-Emotion-Recognition/blob/main/pipeline.drawio.png?raw=true))
+![Pipeline Diagram](https://github.com/jvl-13/Speech-Emotion-Recognition/blob/main/pipeline.drawio.png?raw=true)
 
 1. **Speech Audio Files (.wav)** — input audio files from IEMOCAP.
 2. **Audio Preprocessing** — audio resampled to 16 kHz using Librosa.
